@@ -1,0 +1,56 @@
+{
+  "name": "@kas0235/calibration",
+  "version": "0.1.0",
+  "description": "Measure and fix the calibration of classifier probabilities: log-loss, Brier, ECE, and reliability bins, plus Platt scaling and isotonic (PAV) recalibration. Pure TypeScript, zero runtime dependencies.",
+  "keywords": [
+    "calibration",
+    "isotonic-regression",
+    "platt-scaling",
+    "ece",
+    "brier-score",
+    "reliability-diagram",
+    "model-evaluation",
+    "machine-learning",
+    "probability"
+  ],
+  "license": "MIT",
+  "author": "Karim Semaan",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/karimsemaan/calibration-kit.git"
+  },
+  "homepage": "https://github.com/karimsemaan/calibration-kit#readme",
+  "bugs": {
+    "url": "https://github.com/karimsemaan/calibration-kit/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
